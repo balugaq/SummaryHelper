@@ -1,5 +1,5 @@
 name: SummaryHelper
-version: ${project.version}
+version: ${version}
 main: com.balugaq.summaryhelper.implementation.SummaryHelper
 api-version: 1.18
 depend: [ Slimefun ]
